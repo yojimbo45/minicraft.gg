@@ -1,7 +1,6 @@
 'use client';
 
 import Link from 'next/link';
-import QrDownloadBox from '@/components/QrDownloadBox';
 
 export default function Footer() {
   return (
@@ -40,7 +39,6 @@ export default function Footer() {
           </div>
 
           {/* QR Download Box */}
-          <QrDownloadBox />
         </div>
 
         {/* Bottom separator */}
