@@ -1,0 +1,22 @@
+{
+  "regions_slugs": {
+    "Auvergne-Rhône-Alpes": "auvergne-rhone-alpes",
+    "Hauts-de-France": "hauts-de-france",
+    "Provence-Alpes-Côte d'Azur": "provence-alpes-cote-d-azur",
+    "Grand Est": "grand-est",
+    "Occitanie": "occitanie",
+    "Normandie": "normandie",
+    "Nouvelle-Aquitaine": "nouvelle-aquitaine",
+    "Centre-Val de Loire": "centre-val-de-loire",
+    "Bourgogne-Franche-Comté": "bourgogne-franche-comte",
+    "Bretagne": "bretagne",
+    "Corse": "corse",
+    "Pays de la Loire": "pays-de-la-loire",
+    "Île-de-France": "ile-de-france",
+    "Guadeloupe": "guadeloupe",
+    "Martinique": "martinique",
+    "Guyane": "guyane",
+    "La Réunion": "la-reunion",
+    "Mayotte": "mayotte"
+  }
+}

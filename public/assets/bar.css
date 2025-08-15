@@ -1,0 +1,147 @@
+/* Basic Styles */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background-image: url('assets/map_bg.jpg');
+  background-size: cover;
+}
+
+.plugin-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  margin-top: -50px;
+  z-index: 10001; /* Ensure the progress bar is above other elements */
+}
+
+.bar-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.play-pause {
+  width: 2.4em;
+  height: 2.4em;
+  background-color: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.play-pause::before {
+  content: url('pause.svg');
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+}
+
+.play-pause.checkbox--off::before {
+  content: url('play.svg');
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+}
+
+.progress-container {
+  width: 100%;
+  position: relative;
+}
+
+.progress-line {
+  height: 6px;
+  background-color: #ccc;
+  position: relative;
+  width: 100%;
+  border-radius: 3px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.played {
+  background-color: #fff;
+  height: 6px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0%;
+  border-radius: 3px;
+  transition: width 0.6s linear;
+}
+
+.avbl {
+  position: absolute;
+  width: 100%;
+  height: 6px;
+  top: 0;
+  left: 0;
+}
+
+.graduations {
+  position: absolute;
+  top: 10px;
+  width: 100%;
+  font-size: 12px;
+  color: #fff;
+  pointer-events: none;
+}
+
+.graduation {
+  position: absolute;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+.graduation::before {
+  content: '';
+  display: block;
+  width: 0;
+  height: 10px;
+  border-left: 1px solid black; /* Change 2px to 1px */
+  margin: 0 auto;
+}
+
+.timecode {
+  position: absolute;
+  top: -40px;
+  display: none;
+  font-size: 13px;
+  transform: translateX(-50%);
+}
+
+.timecode .box {
+  background-color: #ffa500;
+  color: #fff;
+  padding: 0 10px;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.hover-time {
+  position: absolute;
+  top: -20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-size: 12px;
+  display: none;
+  transform: translateX(-50%);
+}
+
+i {
+  display: block;
+  width: 3px;
+  height: 6px;
+  position: absolute;
+  background-color: red;
+  top: 0;
+  pointer-events: none;
+  transition: left 0.6s linear;
+}

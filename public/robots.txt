@@ -1,0 +1,16 @@
+# Global rules
+User-agent: *
+Allow: /
+
+# Disallow all API endpoints
+Disallow: /api/
+
+# Disallow query string variations of /map
+Disallow: /map?
+
+# Host
+Host: https://weatheo.com
+
+# Sitemaps
+Sitemap: https://weatheo.com/sitemap.xml
+Sitemap: https://weatheo.com/cities-sitemap.xml

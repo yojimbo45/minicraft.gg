@@ -1,0 +1,18 @@
+[
+  { "name": "La Valette-du-Var", "lat": 43.125, "lng": 5.925, "distance": 4.5 },
+  { "name": "La Seyne-sur-Mer", "lat": 43.1, "lng": 5.883, "distance": 5.2 },
+  {
+    "name": "Saint-Mandrier-sur-Mer",
+    "lat": 43.07,
+    "lng": 5.93,
+    "distance": 5.29
+  },
+  {
+    "name": "Le Revest-les-Eaux",
+    "lat": 43.167,
+    "lng": 5.917,
+    "distance": 5.73
+  },
+  { "name": "La Garde", "lat": 43.123, "lng": 6.012, "distance": 6.39 },
+  { "name": "Ollioules", "lat": 43.143, "lng": 5.845, "distance": 6.96 }
+]

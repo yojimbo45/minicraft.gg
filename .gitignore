@@ -1,0 +1,37 @@
+# Node/Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+.cache/
+.turbo/
+.vercel/
+coverage/
+*.log
+.env*
+.DS_Store
+
+# Unity builds or large assets (keep out unless using LFS)
+*.unitypackage
+*.bundle
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.mp4
+*.mov
+
+# secrets
+*.env
+*.env.*
+*service_account*.json
+*firebase-adminsdk*.json
+
+
+# secrets
+*.env
+*.env.*
+*service_account*.json
+*firebase-adminsdk*.json
+firebase-adminsdk.json
